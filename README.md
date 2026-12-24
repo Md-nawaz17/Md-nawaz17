@@ -36,9 +36,17 @@ Open to **AI/ML Engineer**, **Full Stack Developer**, and **Software Engineer** 
 AI-powered resume ATS scoring, job matching, and cover letter generation.
 `React` `TypeScript` `Python` `FastAPI`
 
+- Weighted ATS scoring across 8 categories with job description keyword matching
+- LLM cover letter generation (NVIDIA / Anthropic APIs) with local fallback
+- PDF/DOCX/TXT parsing, PDF report export, pytest API tests and GitHub Actions CI
+
 **[StockPilot — Smart Inventory Management System](https://github.com/Md-nawaz17/smart-inventory-management-system)** · [Live Demo](https://stockpilot-im-app.vercel.app/login)
 Full-stack inventory management dashboard with authentication and real-time analytics.
 `React.js` `Node.js` `Express.js` `MongoDB` `JWT auth`
+
+- 12 REST endpoints with per-user data isolation, deployed on Vercel
+- JWT, bcrypt, Helmet and rate-limited authentication
+- Reorder alerts, 30-day stock analytics and Excel export
 
 ---
 
