@@ -54,6 +54,7 @@ Full-stack inventory management dashboard with authentication and real-time anal
 
 - NVIDIA — [Getting Started with AI on Jetson Nano](https://learn.nvidia.com/certificates?id=JLIBEZPlRly3TEEt-VnpUA)
 - NVIDIA — [Develop, Customize and Publish in Omniverse with Extensions](https://learn.nvidia.com/certificates?id=D5DJKNBOShiSg3gvXSeoow)
-- Deep Learning with TensorFlow · AI World (NXT WAVE) · Python Workshop
+- IBM (Cognitive Class) — [Deep Learning with TensorFlow](https://courses.cognitiveclass.ai/certificates/dd74b63169594b61a1bafcae2bf833cb) (ML0120EN), May 2025
+- AI World (NXT WAVE) · Python Workshop
 
 ---
